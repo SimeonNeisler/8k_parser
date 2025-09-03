@@ -1,0 +1,5 @@
+src/config/config.py
+.venv/
+data/
+schemas/
+*.pyc
